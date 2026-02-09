@@ -1,0 +1,16 @@
+<Project Sdk="Aspire.AppHost.Sdk/13.1.0">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UserSecretsId>7ca594f9-5aa6-4586-aebb-65ce3ad54154</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\paperless-opds\paperless-opds.csproj" />
+    <ProjectReference Include="..\paperless-opds.hosting.paperless-ngx\paperless-opds.hosting.paperless-ngx.csproj" IsAspireProjectResource="false" />
+  </ItemGroup>
+
+</Project>

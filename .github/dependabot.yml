@@ -1,0 +1,28 @@
+version: 2
+updates:
+ - package-ecosystem: "devcontainers"
+   directory: "/"
+   schedule:
+     interval: daily
+
+ - package-ecosystem: "github-actions"
+   directory: "/"
+   schedule:
+     interval: daily
+
+ - package-ecosystem: "nuget"
+   directory: "/"
+   schedule:
+     interval: daily
+   groups:
+     open-telemetry:
+       patterns:
+         - "OpenTelemetry.*"
+     dotnet:
+        patterns:
+          - "Microsoft.Extensions.*"
+          - "Microsoft.AspNetCore.*"
+     testing:
+       patterns:
+         - "xunit*"
+         - "Microsoft.Testing.*"

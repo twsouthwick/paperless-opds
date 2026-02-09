@@ -1,0 +1,23 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "az account show": true,
+        "az acr list": true,
+        "az bicep": true,
+        "az group list": true,
+        "az cognitiveservices account list": true,
+        "az cognitiveservices account show": true,
+        "az cognitiveservices model list": true,
+        "az cognitiveservices deployment list": true,
+        "az cognitiveservices account deployment list": true,
+        "az cognitiveservices account deployment show": true,
+        "az containerapp show": true,
+        "az containerapp logs show": true,
+        "azd env get-values": true,
+        "gh auth status": true,
+        "gh repo view": true,
+        "git remote get-url": true,
+        "dotnet build": true,
+        "ForEach-Object": true,
+        "ConvertFrom-Json": true
+    }
+}

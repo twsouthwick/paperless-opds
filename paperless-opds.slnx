@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/paperless-opds/paperless-opds.csproj" />
+    <Project Path="src/paperless-opds.apphost/paperless-opds.apphost.csproj" />
+    <Project Path="src/paperless-opds.paperless-ngx/paperless-opds.paperless-ngx.csproj" />
+    <Project Path="src/paperless-opds.hosting.paperless-ngx/paperless-opds.hosting.paperless-ngx.csproj" />
+    <Project Path="src/paperless-opds.service-defaults/paperless-opds.service-defaults.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/paperless-opds.tests/paperless-opds.tests.csproj" />
+  </Folder>
+</Solution>
